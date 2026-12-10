@@ -70,11 +70,20 @@ A multi-role CRM web application built with **Laravel 11** and **Bootstrap 5** f
 
 ## Screenshots
 
-Place captured screenshots inside [`docs/screenshots/`](docs/screenshots/):
+### Login Screen
+![Login Screen](docs/screenshots/login.png)
 
-- [`docs/screenshots/login.png`](docs/screenshots/login.png) — Login screen
-- [`docs/screenshots/admin-dashboard.png`](docs/screenshots/admin-dashboard.png) — Admin dashboard KPIs & 7-day sales chart
-- [`docs/screenshots/opportunities.png`](docs/screenshots/opportunities.png) — Opportunities & sales pipeline
-- [`docs/screenshots/invoice-print.png`](docs/screenshots/invoice-print.png) — Printable invoice view
-- [`docs/screenshots/employee-dashboard.png`](docs/screenshots/employee-dashboard.png) — Employee workspace
-- [`docs/screenshots/client-portal.png`](docs/screenshots/client-portal.png) — Client purchases & invoices portal
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+
+### Opportunities & Sales Pipeline
+![Opportunities and Sales Pipeline](docs/screenshots/opportunities.png)
+
+### Printable Invoice View
+![Printable Invoice View](docs/screenshots/invoice-print.png)
+
+### Employee Workspace
+![Employee Workspace](docs/screenshots/employee-dashboard.png)
+
+### Client Portal
+![Client Portal](docs/screenshots/client-portal.png)
